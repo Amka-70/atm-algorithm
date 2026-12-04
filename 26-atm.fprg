@@ -4,48 +4,53 @@
         <attribute name="name" value="26-atm"/>
         <attribute name="authors" value="Alijonov-Aminjon"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-12-04 10:03:17 "/>
+        <attribute name="saved" value="2026-12-04 10:18:43 "/>
         <attribute name="created" value="QWxpam9ub3YtQW1pbmpvbjtQQy0wMjsyMDI2LTEyLTA0OyIwOTo0MjoyOSAiOzMwODM="/>
-        <attribute name="edited" value="QWxpam9ub3YtQW1pbmpvbjtQQy0wMjsyMDI2LTEyLTA0OyIxMDowMzoxNyAiOzE7MzE3Nw=="/>
+        <attribute name="edited" value="QWxpam9ub3YtQW1pbmpvbjtQQy0wMjsyMDI2LTEyLTA0OyIxMDoxODo0MyAiOzI7MzE4Mw=="/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
         <body>
             <declare name="balance" type="Integer" array="False" size=""/>
             <assign variable="balance" expression="30000"/>
-            <output expression="&quot;&#1044;&#1077;&#1081;&#1089;&#1090;&#1074;&#1080;&#1077;; 1-&#1073;&#1072;&#1083;&#1072;&#1085;&#1089;, 2-&#1089;&#1085;&#1103;&#1090;&#1100;,3-&#1087;&#1086;&#1087;&#1086;&#1083;&#1085;&#1080;&#1090;&#1100;&quot;" newline="True"/>
             <declare name="choice" type="Integer" array="False" size=""/>
+            <output expression="&quot;&#1044;&#1077;&#1081;&#1089;&#1090;&#1074;&#1080;&#1077;; 1-&#1073;&#1072;&#1083;&#1072;&#1085;&#1089;, 2-&#1089;&#1085;&#1103;&#1090;&#1100;,3-&#1087;&#1086;&#1087;&#1086;&#1083;&#1085;&#1080;&#1090;&#1100; 4-&#1074;&#1099;&#1093;&#1086;&#1076;&quot;" newline="True"/>
             <input variable="choice"/>
-            <if expression="choice ==1">
-                <then>
-                    <output expression="&quot;&#1041;&#1072;&#1083;&#1072;&#1085;&#1089;:&quot; &amp; balance &amp;&quot;&#1089;&#1091;&#1084;&quot;" newline="True"/>
-                </then>
-                <else>
-                    <if expression="choice == 2">
-                        <then>
-                            <output expression="&quot;&#1057;&#1082;&#1086;&#1083;&#1100;&#1082;&#1086;?(&#1041;&#1072;&#1083;&#1072;&#1085;&#1089; &quot; &amp; balance &amp; &quot;&#1089;&#1091;&#1084;)&quot;" newline="True"/>
-                            <declare name="amount" type="Integer" array="False" size=""/>
-                            <input variable="amount"/>
-                            <assign variable="balance" expression="balance-amount"/>
-                            <output expression="&quot;&#1041;&#1072;&#1083;&#1072;&#1085;&#1089;:&quot; &amp; balance &amp;&quot;&#1089;&#1091;&#1084;&quot;" newline="True"/>
-                        </then>
-                        <else>
-                            <if expression="choice ==3">
-                                <then>
-                                    <output expression="&quot;&#1057;&#1082;&#1086;&#1083;&#1100;&#1082;&#1086;?(&#1041;&#1072;&#1083;&#1072;&#1085;&#1089; &quot; &amp; balance &amp; &quot;&#1089;&#1091;&#1084;)&quot;" newline="True"/>
-                                    <declare name="amount" type="Integer" array="False" size=""/>
-                                    <input variable="amount"/>
-                                    <assign variable="balance" expression="balance-amount"/>
-                                    <output expression="&quot;&#1041;&#1072;&#1083;&#1072;&#1085;&#1089;:&quot; &amp; balance &amp;&quot;&#1089;&#1091;&#1084;&quot;" newline="True"/>
-                                </then>
-                                <else>
-                                    <output expression="&quot;&#1053;&#1077;&#1090; &#1090;&#1072;&#1082;&#1086;&#1081; &#1086;&#1087;&#1077;&#1088;&#1072;&#1094;&#1080;&#1080;&quot;" newline="True"/>
-                                </else>
-                            </if>
-                        </else>
-                    </if>
-                </else>
-            </if>
+            <while expression="choice != 4">
+                <if expression="choice ==1">
+                    <then>
+                        <output expression="&quot;&#1041;&#1072;&#1083;&#1072;&#1085;&#1089;:&quot; &amp; balance &amp;&quot;&#1089;&#1091;&#1084;&quot;" newline="True"/>
+                    </then>
+                    <else>
+                        <if expression="choice == 2">
+                            <then>
+                                <output expression="&quot;&#1057;&#1082;&#1086;&#1083;&#1100;&#1082;&#1086;?(&#1041;&#1072;&#1083;&#1072;&#1085;&#1089; &quot; &amp; balance &amp; &quot;&#1089;&#1091;&#1084;)&quot;" newline="True"/>
+                                <declare name="amount" type="Integer" array="False" size=""/>
+                                <input variable="amount"/>
+                                <assign variable="balance" expression="balance-amount"/>
+                                <output expression="&quot;&#1041;&#1072;&#1083;&#1072;&#1085;&#1089;:&quot; &amp; balance &amp;&quot;&#1089;&#1091;&#1084;&quot;" newline="True"/>
+                            </then>
+                            <else>
+                                <if expression="choice ==3">
+                                    <then>
+                                        <output expression="&quot;&#1057;&#1082;&#1086;&#1083;&#1100;&#1082;&#1086;?(&#1041;&#1072;&#1083;&#1072;&#1085;&#1089; &quot; &amp; balance &amp; &quot;&#1089;&#1091;&#1084;)&quot;" newline="True"/>
+                                        <declare name="amount" type="Integer" array="False" size=""/>
+                                        <input variable="amount"/>
+                                        <assign variable="balance" expression="balance-amount"/>
+                                        <output expression="&quot;&#1041;&#1072;&#1083;&#1072;&#1085;&#1089;:&quot; &amp; balance &amp;&quot;&#1089;&#1091;&#1084;&quot;" newline="True"/>
+                                    </then>
+                                    <else>
+                                        <output expression="&quot;&#1053;&#1077;&#1090; &#1090;&#1072;&#1082;&#1086;&#1081; &#1086;&#1087;&#1077;&#1088;&#1072;&#1094;&#1080;&#1080;&quot;" newline="True"/>
+                                    </else>
+                                </if>
+                            </else>
+                        </if>
+                    </else>
+                </if>
+                <output expression="&quot;&#1044;&#1077;&#1081;&#1089;&#1090;&#1074;&#1080;&#1077;; 1-&#1073;&#1072;&#1083;&#1072;&#1085;&#1089;, 2-&#1089;&#1085;&#1103;&#1090;&#1100;,3-&#1087;&#1086;&#1087;&#1086;&#1083;&#1085;&#1080;&#1090;&#1100; 4-&#1074;&#1099;&#1093;&#1086;&#1076;&quot;" newline="True"/>
+                <input variable="choice"/>
+            </while>
+            <output expression="&quot;&#1044;&#1086; &#1089;&#1074;&#1080;&#1076;&#1072;&#1085;&#1080;&#1077;&quot;" newline="True"/>
         </body>
     </function>
 </flowgorithm>
